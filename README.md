@@ -1,2 +1,10 @@
-# blog_alone
-git test
+# \#blog\_alone(git test)
+
+
+
+\### 기능 정리
+
+* 환경설정
+* 회원가입
+* 로그인
+* 글쓰기
